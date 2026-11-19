@@ -1,6 +1,6 @@
 # MD Editor
 
-**MD Editor ([mdeditor.app](https://mdeditor.app)) is a free, light Markdown editor for Windows, Linux and Android, made by ZORYA.** MD Editor for Mac, iPhone and iPad is coming to the App Store.
+**MD Editor ([mdeditor.app](https://mdeditor.app)) is a free, light Markdown editor for Windows, Linux, Android and Mac, made by ZORYA.** MD Editor for iPhone and iPad is coming to the App Store.
 
 It highlights Markdown as you type, shows hard-to-read Markdown as a clean rendered page, and edits plain .md files where they are, so you and your AI work on the same files. No account, no analytics, no tracking, no ads.
 
@@ -26,7 +26,7 @@ This repository is MD Editor's public home on GitHub: this page and the issue tr
 | Windows | Windows 10 and Windows 11 | [Microsoft Store](https://apps.microsoft.com/detail/9N89RHKWLKV5?mode=full) |
 | Linux | x64 and arm64: a .deb for Ubuntu 22.04 or later and Debian 12 or later, a .tar.gz for other distributions | [GitHub Releases](https://github.com/zorya-official/mdeditor/releases/latest) |
 | Android | Android 8.0 or later | Google Play: coming soon |
-| Mac | macOS 14 or later | Mac App Store: coming soon |
+| Mac | macOS 14 or later | [Mac App Store](https://apps.apple.com/app/id6782664123?platform=mac) |
 | iPhone and iPad | iOS and iPadOS 17 or later | App Store: coming soon |
 
 Store links appear here and on [mdeditor.app](https://mdeditor.app) as each store goes live.
@@ -58,9 +58,9 @@ Store links appear here and on [mdeditor.app](https://mdeditor.app) as each stor
 - Open a .md file with Android's file picker, from your phone or a storage app, or choose MD Editor when another app opens one.
 - A small download: the app bundle is under 3 MB.
 
-## Mac, iPhone and iPad (coming to the App Store)
+## Mac, iPhone and iPad (Mac on the Mac App Store, iPhone and iPad coming to the App Store)
 
-One app for Mac, iPhone and iPad. It is not available yet.
+One app for Mac, iPhone and iPad. On Mac it is free on the Mac App Store. On iPhone and iPad it is not available yet: the App Store does not have it so far.
 
 - Write right on the rendered page: headings look like headings, bold looks bold, and no Markdown symbols get in your way. The file stays plain Markdown, and what you did not edit stays exactly as it was.
 - Write view: one clean sheet of paper. Select text and a small toolbar formats it. On iPhone, a formatting bar above the keyboard.
@@ -75,7 +75,7 @@ One app for Mac, iPhone and iPad. It is not available yet.
 ## What MD Editor does not do
 
 - No sync on Windows, Linux or Android. (Free iCloud sync is only in the Apple app.)
-- The Android app does not reload a file when another app changes it; that notice is on Windows and Linux (and in the coming Mac app).
+- The Android app does not reload a file when another app changes it; that notice is on Windows and Linux, and on Mac.
 - The preview has no math, no diagrams (Mermaid) and no code syntax colouring.
 
 ## Questions
@@ -84,7 +84,7 @@ One app for Mac, iPhone and iPad. It is not available yet.
 Save the answer as a .md file and open it in MD Editor, or paste it into a new document. The preview shows its headings, lists, tables and code as a clean page, in light or dark mode.
 
 **Can I work on the same Markdown file as an AI agent?**
-Yes. MD Editor edits plain .md files in place and saves as you type, so an AI agent reads your latest text. On Windows and Linux, when an AI agent changes a file you have open, MD Editor shows the new version. If you have unsaved edits, it asks whether to keep both versions, use the one on disk, or keep yours.
+Yes. MD Editor edits plain .md files in place and saves as you type, so an AI agent reads your latest text. On Windows, Linux and Mac, when an AI agent changes a file you have open, MD Editor shows the new version. If you have unsaved edits, it asks whether to keep both versions, use the one on disk, or keep yours.
 
 **Is MD Editor free? Do I need an account?**
 Yes, it's free, with no ads and no in-app purchases. You don't need an account.
