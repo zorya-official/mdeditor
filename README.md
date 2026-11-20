@@ -1,6 +1,6 @@
 # MD Editor
 
-**MD Editor ([mdeditor.app](https://mdeditor.app)) is a free, light Markdown editor for Windows, Linux, Android and Mac, made by ZORYA.** MD Editor for iPhone and iPad is coming to the App Store.
+**MD Editor ([mdeditor.app](https://mdeditor.app)) is a free, light Markdown editor for Windows, Linux, Android, Mac, iPhone and iPad, made by ZORYA.**
 
 It highlights Markdown as you type, shows hard-to-read Markdown as a clean rendered page, and edits plain .md files where they are, so you and your AI work on the same files. No account, no analytics, no tracking, no ads.
 
@@ -27,7 +27,7 @@ This repository is MD Editor's public home on GitHub: this page and the issue tr
 | Linux | x64 and arm64: a .deb for Ubuntu 22.04 or later and Debian 12 or later, a .tar.gz for other distributions | [GitHub Releases](https://github.com/zorya-official/mdeditor/releases/latest) |
 | Android | Android 8.0 or later | Google Play: coming soon |
 | Mac | macOS 14 or later | [Mac App Store](https://apps.apple.com/app/id6782664123?platform=mac) |
-| iPhone and iPad | iOS and iPadOS 17 or later | App Store: coming soon |
+| iPhone and iPad | iOS and iPadOS 17 or later | [App Store](https://apps.apple.com/app/id6782664123) |
 
 Store links appear here and on [mdeditor.app](https://mdeditor.app) as each store goes live.
 
@@ -58,9 +58,9 @@ Store links appear here and on [mdeditor.app](https://mdeditor.app) as each stor
 - Open a .md file with Android's file picker, from your phone or a storage app, or choose MD Editor when another app opens one.
 - A small download: the app bundle is under 3 MB.
 
-## Mac, iPhone and iPad (Mac on the Mac App Store, iPhone and iPad coming to the App Store)
+## Mac, iPhone and iPad (on the App Store)
 
-One app for Mac, iPhone and iPad. On Mac it is free on the Mac App Store. On iPhone and iPad it is not available yet: the App Store does not have it so far.
+One app for Mac, iPhone and iPad. It is free on the App Store.
 
 - Write right on the rendered page: headings look like headings, bold looks bold, and no Markdown symbols get in your way. The file stays plain Markdown, and what you did not edit stays exactly as it was.
 - Write view: one clean sheet of paper. Select text and a small toolbar formats it. On iPhone, a formatting bar above the keyboard.
