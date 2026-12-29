@@ -25,7 +25,7 @@ This repository is MD Editor's public home on GitHub: this page and the issue tr
 | --- | --- | --- |
 | Windows | Windows 10 and Windows 11 | [Microsoft Store](https://apps.microsoft.com/detail/9N89RHKWLKV5?mode=full) |
 | Linux | x64 and arm64: a .deb for Ubuntu 22.04 or later and Debian 12 or later, a .tar.gz for other distributions | [GitHub Releases](https://github.com/zorya-official/mdeditor/releases/latest) |
-| Android | Android 8.0 or later | Google Play: coming soon |
+| Android | Android 8.0 or later | In testing before its release on Google Play: [join the test](https://mdeditor.app/#android) |
 | Mac | macOS 14 or later | [Mac App Store](https://apps.apple.com/app/id6782664123?platform=mac) |
 | iPhone and iPad | iOS and iPadOS 17 or later | [App Store](https://apps.apple.com/app/id6782664123) |
 
