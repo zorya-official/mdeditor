@@ -1,6 +1,6 @@
 # MD Editor
 
-**MD Editor ([mdeditor.app](https://mdeditor.app)) is a free, light Markdown editor for Windows, Linux, Android, Mac, iPhone and iPad, made by ZORYA.**
+**MD Editor ([mdeditor.app](https://mdeditor.app)) is a free, light Markdown editor for Windows, Linux, Android, Mac, iPhone, iPad and Apple Vision Pro, made by ZORYA.**
 
 It highlights Markdown as you type, shows hard-to-read Markdown as a clean rendered page, and edits plain .md files where they are, so you and your AI work on the same files. No account, no analytics, no tracking, no ads.
 
@@ -28,6 +28,7 @@ This repository is MD Editor's public home on GitHub: this page and the issue tr
 | Android | Android 8.0 or later | In testing before its release on Google Play: [join the test](https://mdeditor.app/#android) |
 | Mac | macOS 14 or later | [Mac App Store](https://apps.apple.com/app/id6782664123?platform=mac) |
 | iPhone and iPad | iOS and iPadOS 17 or later | [App Store](https://apps.apple.com/app/id6782664123) |
+| Apple Vision Pro | visionOS 2 or later | [App Store](https://apps.apple.com/app/id6782664123?platform=vision) |
 
 Store links appear here and on [mdeditor.app](https://mdeditor.app) as each store goes live.
 
@@ -56,27 +57,32 @@ Store links appear here and on [mdeditor.app](https://mdeditor.app) as each stor
 - Documents open in Write: you write right on the rendered page, and the file stays plain Markdown. A formatting bar above the keyboard: bold, italics, strikethrough, links, headings and lists.
 - Source view with live syntax highlighting, and Preview, one tap away. Settings › Open Documents In chooses the view documents open in (Write by default). Undo and redo.
 - Open a .md file with Android's file picker, from your phone or a storage app, or choose MD Editor when another app opens one.
-- A small download: the app bundle is under 3 MB.
+- When another app or an AI tool changes the file you have open, the new version appears, and the change can be undone. With unsaved edits MD Editor asks whether to keep both versions, use the one on disk, or keep yours.
+- Paste from ChatGPT, Claude or a web page, and headings, bold text, tables and code come in as Markdown. Share text, a link or part of a web page from another app to start a new document.
+- Math (LaTeX) and diagrams (Mermaid) are drawn, and code is in colour. An outline of the headings, and optional line numbers in Source.
+- A small download: the app bundle is under 5 MB.
 
-## Mac, iPhone and iPad (on the App Store)
+## Mac, iPhone, iPad and Apple Vision Pro (on the App Store)
 
-One app for Mac, iPhone and iPad. It is free on the App Store.
+One app for Mac, iPhone, iPad and Apple Vision Pro. It is free on the App Store.
 
 - Write right on the rendered page: headings look like headings, bold looks bold, and no Markdown symbols get in your way. The file stays plain Markdown, and what you did not edit stays exactly as it was.
 - Write view: one clean sheet of paper. Select text and a small toolbar formats it. On iPhone, a formatting bar above the keyboard.
 - Source view with live syntax highlighting, when you want the Markdown itself.
-- Split view and a live preview on Mac and iPad.
+- Split view and a live preview on Mac, iPad, iPhone Duo and Apple Vision Pro.
 - Open, edit and save .md files where they are, with Open Recent and drag and drop.
-- Optional free sync through your own private iCloud, across Mac, iPhone and iPad.
-- On Mac, when another app or an AI tool changes the file you have open, MD Editor notices; with unsaved edits it asks whether to keep both versions, use the one on disk, or keep yours.
-- Export to PDF on Mac. Full menus, keyboard shortcuts and Find on Mac.
+- Optional free sync through your own private iCloud, across Mac, iPhone, iPad and Apple Vision Pro.
+- When another app or an AI tool changes the file you have open, the new version appears and you keep your place; with unsaved edits MD Editor asks whether to keep both versions, use the one on disk, or keep yours.
+- Paste from ChatGPT, Claude or any web page, and headings, bold text, tables and code come in as Markdown. On iPhone and iPad, share text, a link or part of a web page from another app to start a new document.
+- Math (LaTeX) and diagrams (Mermaid) are drawn, and code is in colour. An outline of the headings, and optional line numbers in Source.
+- Several documents side by side on Mac, iPad, iPhone Duo and Apple Vision Pro.
+- Export to PDF. Full menus, keyboard shortcuts and Find on Mac.
 - No accounts, no analytics, no tracking, no ads. Works fully offline.
 
 ## What MD Editor does not do
 
 - No sync on Windows, Linux or Android. (Free iCloud sync is only in the Apple app.)
-- The Android app does not reload a file when another app changes it; that notice is on Windows and Linux, and on Mac.
-- The preview has no math, no diagrams (Mermaid) and no code syntax colouring.
+- The current Windows and Linux versions do not draw math or diagrams (Mermaid) and do not colour code. The apps for Mac, iPhone, iPad, Apple Vision Pro and Android do.
 
 ## Questions
 
@@ -84,7 +90,7 @@ One app for Mac, iPhone and iPad. It is free on the App Store.
 Save the answer as a .md file and open it in MD Editor, or paste it into a new document. The preview shows its headings, lists, tables and code as a clean page, in light or dark mode.
 
 **Can I work on the same Markdown file as an AI agent?**
-Yes. MD Editor edits plain .md files in place and saves as you type, so an AI agent reads your latest text. On Windows, Linux and Mac, when an AI agent changes a file you have open, MD Editor shows the new version. If you have unsaved edits, it asks whether to keep both versions, use the one on disk, or keep yours.
+Yes. MD Editor edits plain .md files in place and saves as you type, so an AI agent reads your latest text. When an AI agent changes a file you have open, MD Editor shows the new version. If you have unsaved edits, it asks whether to keep both versions, use the one on disk, or keep yours.
 
 **Is MD Editor free? Do I need an account?**
 Yes, it's free, with no ads and no in-app purchases. You don't need an account.
